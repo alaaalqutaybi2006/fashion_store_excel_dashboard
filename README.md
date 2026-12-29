@@ -1,6 +1,6 @@
 # Fashion Store Sales & Profitability Dashboard (Microsoft Excel)
 
-Dashboard_preview.png
+<img src="Dashboard_preview.png" alt="Dashboard Preview" width="100%">
 
 ## Project Overview
 An interactive **Microsoft Excel** business intelligence dashboard built to analyze Q1 2026 sales performance, profitability, regional demand, product mix, and payment preferences for a women's fashion retail store operating across five Yemeni cities (currency: Yemeni Rial — **YER**).
